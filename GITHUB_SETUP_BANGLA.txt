@@ -1,0 +1,2 @@
+GitHub APK Build
+ZIP extract করুন। নতুন private repository তৈরি করুন। android ও server ফোল্ডারসহ সব ফাইল repository root-এ দিন। .github/workflows/build.yml অবশ্যই root-এ থাকবে। ওয়েব আপলোডে hidden folder বাদ গেলে Add file > Create new file দিয়ে .github/workflows/build.yml তৈরি করে build.yml-এর লেখা পেস্ট করুন। Commit করার পর Actions > Build Android APK > সর্বশেষ run > Artifacts > Excel-AI-Master-Pro-APK ডাউনলোড করুন। ZIP extract করে app-debug.apk পাবেন। এটি debug APK, পূর্ণাঙ্গ AI নয়। PC server চালু থাকতে হবে। GitHub-এ build পরীক্ষা করা হয়নি।
